@@ -1,4 +1,6 @@
 # Joe Shenouda
+
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/joe-shenouda/joe-shenouda/badge)](https://securityscorecards.dev/viewer/?uri=github.com/joe-shenouda/joe-shenouda)
 ### Cybersecurity Leader | CISO | Strategist
 
 <p align="left">
