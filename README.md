@@ -49,7 +49,7 @@ Open-source builds that put security leadership into working code. Most of them 
 | **Windows Security Checks** | PowerShell audit of Windows 11 security posture (Secure Boot, VBS, Credential Guard, TPM, Defender) with -Fix / -WhatIf, history diff, CSV export and Pester tests. | [Live](https://joe-shenouda.github.io/Windows-Security-Checks/) · [Code](https://github.com/joe-shenouda/Windows-Security-Checks) |
 | **dots** | Turns photos into Voronoi stippling dot art in the browser, with presets, size clamping and vendored offline libraries. | [Live](https://joe-shenouda.github.io/dots/) · [Code](https://github.com/joe-shenouda/dots) |
 | **Interactive Desktop Environment** | Cyber-Consult desktop in the browser: a windowed, interactive desktop environment built with HTML, CSS and JavaScript. | [Live](https://joe-shenouda.github.io/Interactive-Desktop-Environment/) · [Code](https://github.com/joe-shenouda/Interactive-Desktop-Environment) |
-| **TerraNova** | Runnable MVP foundation for the Terra Nova platform: Next.js web app, Fastify API, live weather layers and tests. | [Code](https://github.com/joe-shenouda/TerraNova) |
+| **TerraNova** | Interactive 3D globe MVP - Next.js + Fastify monorepo with place search, live Open-Meteo weather, layers and timeline. | [Live](https://joe-shenouda.github.io/TerraNova/) · [Code](https://github.com/joe-shenouda/TerraNova) |
 
 ### More repositories
 
