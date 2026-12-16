@@ -63,4 +63,4 @@ Open-source builds that put security leadership into working code. Most of them 
 
 ---
 
-📍 **Portfolio:** [joe-shenouda.github.io](https://joe-shenouda.github.io/) · 🌐 **Website:** [shenouda.nl](https://shenouda.nl)
+📍 **Portfolio:** [joe-shenouda.github.io](https://joe-shenouda.github.io/) · 📄 **CV:** [cv.html](https://joe-shenouda.github.io/cv.html) · [PDF](https://joe-shenouda.github.io/cv.pdf) · 🌐 **Website:** [shenouda.nl](https://shenouda.nl)
