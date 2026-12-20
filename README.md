@@ -63,4 +63,11 @@ Open-source builds that put security leadership into working code. Most of them 
 
 ---
 
+## Roadmap
+
+- **More local-first tools:** keep shipping small, offline blue-team and agent-security utilities with reproducible releases.
+- **Deeper case studies:** pair new projects with hands-on write-ups and reference material on shenouda.nl.
+- **Live portfolio dashboard:** surface CI, release and PyPI status for every repository in one place.
+
+
 📍 **Portfolio:** [joe-shenouda.github.io](https://joe-shenouda.github.io/) · 📄 **CV:** [cv.html](https://joe-shenouda.github.io/cv.html) · [PDF](https://joe-shenouda.github.io/cv.pdf) · 🌐 **Website:** [shenouda.nl](https://shenouda.nl)
