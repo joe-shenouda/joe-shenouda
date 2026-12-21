@@ -69,6 +69,19 @@ A results-oriented and strategic CISO with extensive experience in leading compl
 
 Every public repository is listed above — browse them all (including smaller utilities and demos) on [github.com/joe-shenouda?tab=repositories](https://github.com/joe-shenouda?tab=repositories).
 
+### Open-source tools for AI agents
+
+A focused set of local-first, open-source tools for AI coding agents — guardrails, context-cost visibility, safer database migrations and blue-team skills. Start at [shenouda.nl/coding](https://www.shenouda.nl/coding/).
+
+- **[agent-airlock](https://github.com/joe-shenouda/agent-airlock)** — Local-first firewall, secret exfiltration guard, stdio MCP proxy, and hidden-git shadow time-machine for AI coding agents.
+- **[agent-ctxtop](https://github.com/joe-shenouda/agent-ctxtop)** — Local htop-style live token, context window, MCP schema bloat and cost X-Ray dashboard for AI coding agents.
+- **[pg-migration-skill](https://github.com/joe-shenouda/pg-migration-skill)** — Stop AI coding agents from shipping table-locking PostgreSQL migrations. Agent Skill + deterministic SQL analyzer + read-only MCP v2 server. 100% local.
+- **[defenderskills](https://github.com/joe-shenouda/defenderskills)** — Defensive blue-team & DFIR Agent Skill suite (52 skills, 8 tracks) with a read-only offline forensic CLI and 6-tool stdio MCP server.
+- **[evtxlens](https://github.com/joe-shenouda/evtxlens)** — Windows Event Viewer rebuilt in Rust + GPUI — sub-second .evtx triage, DFIR CLI, Sigma matcher, process trees & read-only MCP server.
+- **[kestrelvault](https://github.com/joe-shenouda/kestrelvault)** — KestrelVault: 510-rule detection catalog for Microsoft Sentinel and Microsoft Defender XDR with KQLAnalyzer validation, fixtures, compilers, Bicep, SOAR playbooks and CI/CD.
+
+The full index, with install and usage notes for every tool, lives at [shenouda.nl/coding](https://www.shenouda.nl/coding/).
+
 ---
 
 ## 📦 Published Packages
