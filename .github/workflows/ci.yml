@@ -1,0 +1,33 @@
+name: CI — Profile README Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Validate profile README
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          text = Path("README.md").read_text(encoding="utf-8")
+          assert "# Joe Shenouda" in text, "missing H1"
+          for section in ["Core Competencies", "Live Projects & Tools", "More repositories", "Roadmap"]:
+              assert section in text, f"missing section: {section}"
+          trailing = [i + 1 for i, line in enumerate(text.splitlines()) if line.rstrip() != line]
+          assert not trailing, f"trailing whitespace lines: {trailing[:5]}"
+          print(f"README OK: {len(text.splitlines())} lines")
+          PY
+
