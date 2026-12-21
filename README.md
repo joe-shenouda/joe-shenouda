@@ -39,8 +39,6 @@ A results-oriented and strategic CISO with extensive experience in leading compl
 
 ## 🚀 Projects & Tools
 
-Open-source builds that put security leadership into working code.
-
 | Project | What it does | Links |
 | --- | --- | --- |
 | **Awesome Cyber Skills** | Curated hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive skills. | [Code](https://github.com/joe-shenouda/awesome-cyber-skills) |
