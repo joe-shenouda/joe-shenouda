@@ -39,7 +39,7 @@ A results-oriented and strategic CISO with extensive experience in leading compl
 
 ## 🚀 Projects & Tools
 
-Open-source builds that put security leadership into working code — ordered by star potential: the broadest, most shareable projects first (Awesome Cyber Skills leads with 4.8k stars).
+Open-source builds that put security leadership into working code.
 
 | Project | What it does | Links |
 | --- | --- | --- |
