@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="t">
+  <title id="t">XDR</title>
+  <rect width="48" height="48" rx="11" fill="#242938"/>
+  <g fill="none" stroke="#7DD3FC" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 6.5 L35 11 V20 C35 28.5 30.2 34.4 24 37.5 C17.8 34.4 13 28.5 13 20 V11 Z" fill="#7DD3FC" fill-opacity="0.13" stroke-width="2.2"/>
+    <path d="M18.8 21.6 L22.7 25.5 L29.6 17.8" stroke-width="2.4"/>
+  </g>
+  <text x="24" y="40" fill="#F5F7FF" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.6" text-anchor="middle">XDR</text>
+</svg>

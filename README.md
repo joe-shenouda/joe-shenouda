@@ -1,20 +1,20 @@
 # Joe Shenouda
 
-### Cybersecurity Leader | CISO | Strategist
+<p align="center">
+  <img width="560" alt="Cybersecurity Leader, CISO &amp; Security Strategist, SOC &amp; MSS Delivery, Threat Intelligence, Blue-Team Toolsmith" src="./assets/roles.svg">
+</p>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/josephshenouda/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://x.com/JoeyShenouda" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-  </a>
-  <a href="https://shenouda.nl" target="_blank">
-    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=wordpress&logoColor=white" alt="Blog"/>
-  </a>
-  <a href="https://github.com/joe-shenouda?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/josephshenouda/"><img height="30" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111C33?style=for-the-badge&amp;logo=linkedin&amp;logoColor=7DD3FC"></a>&emsp;
+  <a href="https://x.com/JoeyShenouda"><img height="30" alt="X" src="https://img.shields.io/badge/X-111C33?style=for-the-badge&amp;logo=x&amp;logoColor=7DD3FC"></a>&emsp;
+  <a href="https://shenouda.nl"><img height="30" alt="shenouda.nl" src="https://img.shields.io/badge/shenouda.nl-111C33?style=for-the-badge&amp;logo=wordpress&amp;logoColor=7DD3FC"></a>&emsp;
+  <a href="https://joe-shenouda.github.io/"><img height="30" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111C33?style=for-the-badge&amp;logo=githubpages&amp;logoColor=7DD3FC"></a>&emsp;
+  <a href="https://joe-shenouda.github.io/cv.pdf"><img height="30" alt="CV (PDF)" src="https://img.shields.io/badge/CV%20PDF-111C33?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=7DD3FC"></a>&emsp;
+  <a href="https://github.com/joe-shenouda?tab=repositories"><img height="30" alt="Repositories" src="https://img.shields.io/badge/Repositories-111C33?style=for-the-badge&amp;logo=github&amp;logoColor=7DD3FC"></a>
+</p>
+
+<p align="center">
+  <img width="100%" alt="Animated security operations console: a terminal, a shield hub with travelling data pulses and a rotating radar sweep" src="./assets/hero.svg">
 </p>
 
 ---
@@ -68,6 +68,66 @@ A results-oriented and strategic CISO with extensive experience in leading compl
 ### More repositories
 
 Every public repository is listed above — browse them all (including smaller utilities and demos) on [github.com/joe-shenouda?tab=repositories](https://github.com/joe-shenouda?tab=repositories).
+
+---
+
+## 📦 Published Packages
+
+<p align="center">
+  <a href="https://pypi.org/project/defenderskills/"><img alt="defenderskills on PyPI" src="https://img.shields.io/pypi/v/defenderskills?style=for-the-badge&amp;label=defenderskills&amp;color=111C33&amp;labelColor=0D1526&amp;logo=pypi&amp;logoColor=FBBF24"></a>&emsp;
+  <a href="https://pypi.org/project/agent-airlock-cli/"><img alt="agent-airlock-cli on PyPI" src="https://img.shields.io/pypi/v/agent-airlock-cli?style=for-the-badge&amp;label=agent-airlock-cli&amp;color=111C33&amp;labelColor=0D1526&amp;logo=pypi&amp;logoColor=FBBF24"></a>&emsp;
+  <a href="https://pypi.org/project/agent-ctxtop/"><img alt="agent-ctxtop on PyPI" src="https://img.shields.io/pypi/v/agent-ctxtop?style=for-the-badge&amp;label=agent-ctxtop&amp;color=111C33&amp;labelColor=0D1526&amp;logo=pypi&amp;logoColor=FBBF24"></a>&emsp;
+  <a href="https://pypi.org/project/cistep/"><img alt="cistep on PyPI" src="https://img.shields.io/pypi/v/cistep?style=for-the-badge&amp;label=cistep&amp;color=111C33&amp;labelColor=0D1526&amp;logo=pypi&amp;logoColor=FBBF24"></a>&emsp;
+  <a href="https://pypi.org/project/diffscope-cli/"><img alt="diffscope-cli on PyPI" src="https://img.shields.io/pypi/v/diffscope-cli?style=for-the-badge&amp;label=diffscope-cli&amp;color=111C33&amp;labelColor=0D1526&amp;logo=pypi&amp;logoColor=FBBF24"></a>&emsp;
+  <a href="https://www.npmjs.com/package/pg-migration-skill-mcp"><img alt="pg-migration-skill-mcp on npm" src="https://img.shields.io/npm/v/pg-migration-skill-mcp?style=for-the-badge&amp;label=pg-migration-skill-mcp&amp;color=111C33&amp;labelColor=0D1526&amp;logo=npm&amp;logoColor=FBBF24"></a>
+</p>
+
+---
+
+## 🧰 Technical Stack
+
+### Security & Cloud
+
+<p>
+  <a href="https://learn.microsoft.com/azure/sentinel/"><img width="48" height="48" alt="Microsoft Sentinel" title="Microsoft Sentinel" src="./assets/skills/sentinel.svg"></a>&emsp;&ensp;<a href="https://learn.microsoft.com/defender-xdr/"><img width="48" height="48" alt="Microsoft Defender XDR" title="Microsoft Defender XDR" src="./assets/skills/defender.svg"></a>&emsp;&ensp;<a href="https://learn.microsoft.com/kusto/query/"><img width="48" height="48" alt="KQL" title="Kusto Query Language (KQL)" src="./assets/skills/kql.svg"></a>&emsp;&ensp;<a href="https://learn.microsoft.com/azure/"><img width="48" height="48" alt="Azure" title="Microsoft Azure" src="https://skillicons.dev/icons?i=azure&amp;theme=dark"></a>
+  <a href="https://developers.cloudflare.com/"><img width="48" height="48" alt="Cloudflare" title="Cloudflare" src="https://skillicons.dev/icons?i=cloudflare&amp;theme=dark"></a>&emsp;&ensp;<a href="https://www.kernel.org/"><img width="48" height="48" alt="Linux" title="Linux" src="https://skillicons.dev/icons?i=linux&amp;theme=dark"></a>&emsp;&ensp;<a href="https://learn.microsoft.com/windows/"><img width="48" height="48" alt="Windows" title="Windows" src="https://skillicons.dev/icons?i=windows&amp;theme=dark"></a>
+</p>
+
+### Languages
+
+<p>
+  <a href="https://docs.python.org/3/"><img width="48" height="48" alt="Python" title="Python" src="https://skillicons.dev/icons?i=python&amp;theme=dark"></a>&emsp;&ensp;<a href="https://learn.microsoft.com/powershell/"><img width="48" height="48" alt="PowerShell" title="PowerShell" src="https://skillicons.dev/icons?i=powershell&amp;theme=dark"></a>&emsp;&ensp;<a href="https://www.rust-lang.org/"><img width="48" height="48" alt="Rust" title="Rust" src="https://skillicons.dev/icons?i=rust&amp;theme=dark"></a>&emsp;&ensp;<a href="https://www.gnu.org/software/bash/"><img width="48" height="48" alt="Bash" title="Bash" src="https://skillicons.dev/icons?i=bash&amp;theme=dark"></a>&emsp;&ensp;<a href="https://www.typescriptlang.org/docs/"><img width="48" height="48" alt="TypeScript" title="TypeScript" src="https://skillicons.dev/icons?i=ts&amp;theme=dark"></a>&emsp;&ensp;<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img width="48" height="48" alt="JavaScript" title="JavaScript" src="https://skillicons.dev/icons?i=js&amp;theme=dark"></a>&emsp;&ensp;<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img width="48" height="48" alt="HTML" title="HTML" src="https://skillicons.dev/icons?i=html&amp;theme=dark"></a>&emsp;&ensp;<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img width="48" height="48" alt="CSS" title="CSS" src="https://skillicons.dev/icons?i=css&amp;theme=dark"></a>
+</p>
+
+### Data & Delivery
+
+<p>
+  <a href="https://www.postgresql.org/docs/"><img width="48" height="48" alt="PostgreSQL" title="PostgreSQL" src="https://skillicons.dev/icons?i=postgres&amp;theme=dark"></a>&emsp;&ensp;<a href="https://redis.io/docs/latest/"><img width="48" height="48" alt="Redis" title="Redis" src="https://skillicons.dev/icons?i=redis&amp;theme=dark"></a>&emsp;&ensp;<a href="https://docs.docker.com/"><img width="48" height="48" alt="Docker" title="Docker" src="https://skillicons.dev/icons?i=docker&amp;theme=dark"></a>&emsp;&ensp;<a href="https://git-scm.com/doc"><img width="48" height="48" alt="Git" title="Git" src="https://skillicons.dev/icons?i=git&amp;theme=dark"></a>&emsp;&ensp;<a href="https://docs.github.com/"><img width="48" height="48" alt="GitHub" title="GitHub" src="https://skillicons.dev/icons?i=github&amp;theme=dark"></a>&emsp;&ensp;<a href="https://docs.github.com/actions"><img width="48" height="48" alt="GitHub Actions" title="GitHub Actions" src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark"></a>&emsp;&ensp;<a href="https://nextjs.org/docs"><img width="48" height="48" alt="Next.js" title="Next.js" src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark"></a>&emsp;&ensp;<a href="https://docs.npmjs.com/"><img width="48" height="48" alt="npm" title="npm" src="https://skillicons.dev/icons?i=npm&amp;theme=dark"></a>
+</p>
+
+---
+
+## 📊 Activity & Coding
+
+<p align="center">
+  <img width="100%" alt="3D isometric contribution calendar" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/profile-3d/profile-night-rainbow.svg">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/output/github-contribution-grid-snake.svg">
+    <img width="100%" alt="Animated snake moving through my GitHub contribution calendar" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/output/github-contribution-grid-snake-dark.svg">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/joe-shenouda"><img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=joe-shenouda&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github&amp;hide_border=true&amp;bg_color=0D1526&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=F59E0B&amp;border_color=1E2D4D&amp;custom_title=GitHub%20Stats"></a>
+  <a href="https://github.com/joe-shenouda?tab=repositories"><img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joe-shenouda&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0D1526&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;border_color=1E2D4D&amp;custom_title=Top%20Languages"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/joe-shenouda"><img alt="Contribution streak" src="https://streak-stats.demolab.com?user=joe-shenouda&amp;hide_border=true&amp;background=0D1526&amp;border=1E2D4D&amp;stroke=1E2D4D&amp;ring=38BDF8&amp;fire=F59E0B&amp;currStreakNum=E2E8F0&amp;sideNums=E2E8F0&amp;currStreakLabel=38BDF8&amp;sideLabels=94A3B8&amp;dates=64748B"></a>
+</p>
 
 ---
 

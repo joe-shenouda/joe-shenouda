@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="ht hd">
+  <title id="ht">Security operations in motion</title>
+  <desc id="hd">A terminal window running whoami and focus commands, a shield node and travelling data pulses feeding a rotating radar sweep with contact blips.</desc>
+  <style>
+    .caret { animation: blink 1.1s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .fx { display: none; } .caret { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060B16"/>
+      <stop offset="0.55" stop-color="#0B1730"/>
+      <stop offset="1" stop-color="#0A1122"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#38BDF8" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.24"/>
+      <stop offset="0.6" stop-color="#A78BFA" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radarGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="0.7" stop-color="#38BDF8" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#22375C" stroke-width="1" stroke-opacity="0.55"/>
+    </pattern>
+    <radialGradient id="gridFade" cx="0.5" cy="0.5" r="0.62">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.95"/>
+      <stop offset="0.6" stop-color="#fff" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask"><rect width="1280" height="400" fill="url(#gridFade)"/></mask>
+    <clipPath id="frame"><rect width="1280" height="400" rx="28"/></clipPath>
+    <clipPath id="radarClip"><circle cx="1000" cy="200" r="150"/></clipPath>
+    <linearGradient id="sweep" x1="1150" y1="200" x2="1075" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7DD3FC" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#7DD3FC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="termBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12203A"/>
+      <stop offset="1" stop-color="#0C1729"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="400" fill="url(#bg)"/>
+    <circle cx="160" cy="30" r="360" fill="url(#glowCyan)"/>
+    <circle cx="1220" cy="410" r="340" fill="url(#glowViolet)"/>
+    <rect width="1280" height="400" fill="url(#grid)" mask="url(#gridMask)"/>
+    <g>
+      <circle cx="73" cy="54" r="4.5" fill="#34D399"/>
+      <circle cx="73" cy="54" r="4.5" fill="none" stroke="#34D399" stroke-width="1.5" opacity="0">
+        <animate attributeName="r" values="4.5;13;13" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0;0" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="92" y="59" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2.2" fill="#38BDF8">SECURITY OPERATIONS · THREAT INTELLIGENCE</text>
+    </g>
+    <rect x="66" y="92" width="466" height="234" rx="16" fill="#081021" fill-opacity="0.86" stroke="#20365C" stroke-width="1.2"/>
+    <path d="M66 126 H532" stroke="#1A2C4C" stroke-width="1.2"/>
+    <rect x="67" y="93" width="464" height="33" rx="15" fill="url(#termBar)" opacity="0.7"/>
+    <circle cx="91" cy="110" r="5" fill="#F87171"/>
+    <circle cx="109" cy="110" r="5" fill="#FBBF24"/>
+    <circle cx="127" cy="110" r="5" fill="#34D399"/>
+    <text x="150" y="115" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#64748B">joe@shenouda — soc</text>
+    <g font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17">
+      <text x="90" y="165" fill="#38BDF8">$ whoami</text>
+      <text x="90" y="197" fill="#E2E8F0">joe shenouda · cybersecurity leader</text>
+      <text x="90" y="231" fill="#38BDF8">$ focus --now</text>
+      <text x="90" y="263" fill="#94A3B8">soc · threat intel · dfir · tooling</text>
+      <text x="90" y="300" fill="#FBBF24">$</text>
+      <rect class="caret" x="103" y="285" width="9" height="18" rx="1.6" fill="#FBBF24"/>
+    </g>
+    <path d="M532 202 C 574 202 600 200 638 200" fill="none" stroke="#2A4472" stroke-width="1.6"/>
+    <path d="M532 202 C 574 202 600 200 638 200" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="1 8" opacity="0.65"/>
+    <path d="M706 200 C 752 200 792 200 848 200" fill="none" stroke="#2A4472" stroke-width="1.6"/>
+    <path d="M706 200 C 752 200 792 200 848 200" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="1 8" opacity="0.65"/>
+    <circle cx="672" cy="200" r="52" fill="#38BDF8" opacity="0.07" filter="url(#soft)"/>
+    <rect x="640" y="168" width="64" height="64" rx="16" fill="#0E1B34" stroke="#2A4472" stroke-width="1.4"/>
+    <path d="M672 181 L689 187.5 V200.5 C689 211 681.5 218.5 672 222.5 C662.5 218.5 655 211 655 200.5 V187.5 Z" fill="#38BDF8" fill-opacity="0.14" stroke="#7DD3FC" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="672" cy="200" r="3.2" fill="#7DD3FC"/>
+    <g class="fx">
+      <g><circle r="9" fill="#38BDF8" opacity="0.2"/><circle r="3.2" fill="#7DD3FC"/><animateMotion dur="2.8s" repeatCount="indefinite" path="M532 202 C 574 202 600 200 638 200"/></g>
+      <g><circle r="9" fill="#38BDF8" opacity="0.2"/><circle r="3.2" fill="#7DD3FC"/><animateMotion dur="2.8s" begin="1.4s" repeatCount="indefinite" path="M532 202 C 574 202 600 200 638 200"/></g>
+      <g><circle r="9" fill="#A78BFA" opacity="0.22"/><circle r="3.2" fill="#C4B5FD"/><animateMotion dur="2.2s" begin="0.6s" repeatCount="indefinite" path="M706 200 C 752 200 792 200 848 200"/></g>
+      <g><circle r="9" fill="#A78BFA" opacity="0.22"/><circle r="3.2" fill="#C4B5FD"/><animateMotion dur="2.2s" begin="1.7s" repeatCount="indefinite" path="M706 200 C 752 200 792 200 848 200"/></g>
+    </g>
+    <circle cx="1000" cy="200" r="200" fill="url(#radarGlow)"/>
+    <circle cx="1000" cy="200" r="150" fill="#081021" fill-opacity="0.5"/>
+    <circle cx="1000" cy="200" r="150" fill="none" stroke="#2C4A7A" stroke-width="1.5"/>
+    <circle cx="1000" cy="200" r="112" fill="none" stroke="#22375C" stroke-width="1"/>
+    <circle cx="1000" cy="200" r="74" fill="none" stroke="#1B2C4B" stroke-width="1"/>
+    <circle cx="1000" cy="200" r="36" fill="none" stroke="#16243F" stroke-width="1"/>
+    <line x1="850" y1="200" x2="1150" y2="200" stroke="#1E3357" stroke-width="1"/>
+    <line x1="1000" y1="50" x2="1000" y2="350" stroke="#1E3357" stroke-width="1"/>
+    <line x1="1150.0" y1="200.0" x2="1160.0" y2="200.0" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1147.7" y1="226.0" x2="1152.6" y2="226.9" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1141.0" y1="251.3" x2="1145.7" y2="253.0" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1129.9" y1="275.0" x2="1138.6" y2="280.0" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1114.9" y1="296.4" x2="1118.7" y2="299.6" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1096.4" y1="314.9" x2="1099.6" y2="318.7" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1075.0" y1="329.9" x2="1080.0" y2="338.6" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1051.3" y1="341.0" x2="1053.0" y2="345.7" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1026.0" y1="347.7" x2="1026.9" y2="352.6" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1000.0" y1="350.0" x2="1000.0" y2="360.0" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="974.0" y1="347.7" x2="973.1" y2="352.6" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="948.7" y1="341.0" x2="947.0" y2="345.7" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="925.0" y1="329.9" x2="920.0" y2="338.6" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="903.6" y1="314.9" x2="900.4" y2="318.7" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="885.1" y1="296.4" x2="881.3" y2="299.6" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="870.1" y1="275.0" x2="861.4" y2="280.0" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="859.0" y1="251.3" x2="854.3" y2="253.0" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="852.3" y1="226.0" x2="847.4" y2="226.9" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="850.0" y1="200.0" x2="840.0" y2="200.0" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="852.3" y1="174.0" x2="847.4" y2="173.1" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="859.0" y1="148.7" x2="854.3" y2="147.0" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="870.1" y1="125.0" x2="861.4" y2="120.0" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="885.1" y1="103.6" x2="881.3" y2="100.4" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="903.6" y1="85.1" x2="900.4" y2="81.3" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="925.0" y1="70.1" x2="920.0" y2="61.4" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="948.7" y1="59.0" x2="947.0" y2="54.3" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="974.0" y1="52.3" x2="973.1" y2="47.4" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1000.0" y1="50.0" x2="1000.0" y2="40.0" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1026.0" y1="52.3" x2="1026.9" y2="47.4" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1051.3" y1="59.0" x2="1053.0" y2="54.3" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1075.0" y1="70.1" x2="1080.0" y2="61.4" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1096.4" y1="85.1" x2="1099.6" y2="81.3" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1114.9" y1="103.6" x2="1118.7" y2="100.4" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1129.9" y1="125.0" x2="1138.6" y2="120.0" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1141.0" y1="148.7" x2="1145.7" y2="147.0" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <line x1="1147.7" y1="174.0" x2="1152.6" y2="173.1" stroke="#2C4A7A" stroke-width="1" opacity="0.8"/>
+    <g clip-path="url(#radarClip)">
+      <g class="fx">
+        <g><animateTransform attributeName="transform" type="rotate" from="0 1000 200" to="360 1000 200" dur="7s" repeatCount="indefinite"/>
+          <path d="M1000 200 L1150 200 A150 150 0 0 0 1111.5 99.6 Z" fill="url(#sweep)"/>
+          <line x1="1000" y1="200" x2="1150" y2="200" stroke="#7DD3FC" stroke-width="1.6" opacity="0.9"/>
+        </g>
+      </g>
+      <g><circle cx="1064" cy="148" r="3.4" fill="#38BDF8"/>
+        <circle class="fx" cx="1064" cy="148" r="3.4" fill="none" stroke="#38BDF8" stroke-width="1.5" opacity="0">
+          <animate attributeName="r" values="3.4;19;19" dur="3.4s" begin="0.0s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.75;0;0" dur="3.4s" begin="0.0s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <g><circle cx="938" cy="250" r="3.4" fill="#38BDF8"/>
+        <circle class="fx" cx="938" cy="250" r="3.4" fill="none" stroke="#38BDF8" stroke-width="1.5" opacity="0">
+          <animate attributeName="r" values="3.4;19;19" dur="3.4s" begin="1.2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.75;0;0" dur="3.4s" begin="1.2s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <g><circle cx="1086" cy="256" r="3.4" fill="#FBBF24"/>
+        <circle class="fx" cx="1086" cy="256" r="3.4" fill="none" stroke="#FBBF24" stroke-width="1.5" opacity="0">
+          <animate attributeName="r" values="3.4;19;19" dur="3.4s" begin="2.1s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.75;0;0" dur="3.4s" begin="2.1s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <g><circle cx="952" cy="128" r="3.4" fill="#A78BFA"/>
+        <circle class="fx" cx="952" cy="128" r="3.4" fill="none" stroke="#A78BFA" stroke-width="1.5" opacity="0">
+          <animate attributeName="r" values="3.4;19;19" dur="3.4s" begin="2.7s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.75;0;0" dur="3.4s" begin="2.7s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+    </g>
+    <circle cx="1000" cy="200" r="3" fill="#7DD3FC"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1278.5" height="398.5" rx="27.5" fill="none" stroke="#22375C" stroke-width="1.5"/>
+</svg>
