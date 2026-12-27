@@ -71,11 +71,14 @@ Every public repository is listed above — browse them all (including smaller u
 
 ### Open-source tools for AI agents
 
-A focused set of local-first, open-source tools for AI coding agents — guardrails, context-cost visibility, safer database migrations and blue-team skills. Start at [shenouda.nl/coding](https://www.shenouda.nl/coding/).
+A focused set of local-first, open-source tools for AI coding agents — guardrails, context-cost visibility, safer database migrations, diff review, offline API testing, local CI debugging and blue-team skills. Start at [shenouda.nl/coding](https://www.shenouda.nl/coding/).
 
 - **[agent-airlock](https://github.com/joe-shenouda/agent-airlock)** — Local-first firewall, secret exfiltration guard, stdio MCP proxy, and hidden-git shadow time-machine for AI coding agents.
 - **[agent-ctxtop](https://github.com/joe-shenouda/agent-ctxtop)** — Local htop-style live token, context window, MCP schema bloat and cost X-Ray dashboard for AI coding agents.
 - **[pg-migration-skill](https://github.com/joe-shenouda/pg-migration-skill)** — Stop AI coding agents from shipping table-locking PostgreSQL migrations. Agent Skill + deterministic SQL analyzer + read-only MCP v2 server. 100% local.
+- **[diffscope](https://github.com/joe-shenouda/diffscope)** — Zero-dependency risk-first local PR and Git diff reviewer (`DS001`–`DS010`) with SARIF, baseline suppression, GitHub Action, and read-only stdio MCP server.
+- **[ferrohttp](https://github.com/joe-shenouda/ferrohttp)** — Native Rust + GPUI desktop API client, headless CI assertion runner, and stdio MCP server backed by Git-tracked `.http` files — zero cloud, offline by default.
+- **[cistep](https://github.com/joe-shenouda/cistep)** — Interactive local GitHub Actions step-debugger with Docker/Podman snapshot caching, matrix filtering, and lossless YAML auto-patching.
 - **[defenderskills](https://github.com/joe-shenouda/defenderskills)** — Defensive blue-team & DFIR Agent Skill suite (52 skills, 8 tracks) with a read-only offline forensic CLI and 6-tool stdio MCP server.
 - **[evtxlens](https://github.com/joe-shenouda/evtxlens)** — Windows Event Viewer rebuilt in Rust + GPUI — sub-second .evtx triage, DFIR CLI, Sigma matcher, process trees & read-only MCP server.
 - **[kestrelvault](https://github.com/joe-shenouda/kestrelvault)** — KestrelVault: 510-rule detection catalog for Microsoft Sentinel and Microsoft Defender XDR with KQLAnalyzer validation, fixtures, compilers, Bicep, SOAR playbooks and CI/CD.
