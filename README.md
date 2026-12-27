@@ -5,12 +5,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/josephshenouda/"><img height="30" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111C33?style=for-the-badge&amp;logo=linkedin&amp;logoColor=7DD3FC"></a>&emsp;
-  <a href="https://x.com/JoeyShenouda"><img height="30" alt="X" src="https://img.shields.io/badge/X-111C33?style=for-the-badge&amp;logo=x&amp;logoColor=7DD3FC"></a>&emsp;
-  <a href="https://shenouda.nl"><img height="30" alt="shenouda.nl" src="https://img.shields.io/badge/shenouda.nl-111C33?style=for-the-badge&amp;logo=wordpress&amp;logoColor=7DD3FC"></a>&emsp;
-  <a href="https://joe-shenouda.github.io/"><img height="30" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111C33?style=for-the-badge&amp;logo=githubpages&amp;logoColor=7DD3FC"></a>&emsp;
-  <a href="https://joe-shenouda.github.io/cv.pdf"><img height="30" alt="CV (PDF)" src="https://img.shields.io/badge/CV%20PDF-111C33?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=7DD3FC"></a>&emsp;
-  <a href="https://github.com/joe-shenouda?tab=repositories"><img height="30" alt="Repositories" src="https://img.shields.io/badge/Repositories-111C33?style=for-the-badge&amp;logo=github&amp;logoColor=7DD3FC"></a>
+  <a href="https://www.linkedin.com/in/josephshenouda/"><img height="30" alt="LinkedIn" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/linkedin.svg"></a>&emsp;
+  <a href="https://x.com/JoeyShenouda"><img height="30" alt="X" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/x.svg"></a>&emsp;
+  <a href="https://shenouda.nl"><img height="30" alt="shenouda.nl" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/shenouda-nl.svg"></a>&emsp;
+  <a href="https://joe-shenouda.github.io/"><img height="30" alt="Portfolio" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/portfolio.svg"></a>&emsp;
+  <a href="https://joe-shenouda.github.io/cv.pdf"><img height="30" alt="CV (PDF)" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/cv-pdf.svg"></a>&emsp;
+  <a href="https://github.com/joe-shenouda?tab=repositories"><img height="30" alt="Repositories" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/repositories.svg"></a>
 </p>
 
 <p align="center">
@@ -90,12 +90,12 @@ The full index, with install and usage notes for every tool, lives at [shenouda.
 ## 📦 Published Packages
 
 <p align="center">
-  <a href="https://pypi.org/project/defenderskills/"><img alt="defenderskills on PyPI" src="https://img.shields.io/pypi/v/defenderskills?style=for-the-badge&amp;label=defenderskills&amp;color=111C33&amp;labelColor=0D1526&amp;logo=pypi&amp;logoColor=FBBF24"></a>&emsp;
-  <a href="https://pypi.org/project/agent-airlock-cli/"><img alt="agent-airlock-cli on PyPI" src="https://img.shields.io/pypi/v/agent-airlock-cli?style=for-the-badge&amp;label=agent-airlock-cli&amp;color=111C33&amp;labelColor=0D1526&amp;logo=pypi&amp;logoColor=FBBF24"></a>&emsp;
-  <a href="https://pypi.org/project/agent-ctxtop/"><img alt="agent-ctxtop on PyPI" src="https://img.shields.io/pypi/v/agent-ctxtop?style=for-the-badge&amp;label=agent-ctxtop&amp;color=111C33&amp;labelColor=0D1526&amp;logo=pypi&amp;logoColor=FBBF24"></a>&emsp;
-  <a href="https://pypi.org/project/cistep/"><img alt="cistep on PyPI" src="https://img.shields.io/pypi/v/cistep?style=for-the-badge&amp;label=cistep&amp;color=111C33&amp;labelColor=0D1526&amp;logo=pypi&amp;logoColor=FBBF24"></a>&emsp;
-  <a href="https://pypi.org/project/diffscope-cli/"><img alt="diffscope-cli on PyPI" src="https://img.shields.io/pypi/v/diffscope-cli?style=for-the-badge&amp;label=diffscope-cli&amp;color=111C33&amp;labelColor=0D1526&amp;logo=pypi&amp;logoColor=FBBF24"></a>&emsp;
-  <a href="https://www.npmjs.com/package/pg-migration-skill-mcp"><img alt="pg-migration-skill-mcp on npm" src="https://img.shields.io/npm/v/pg-migration-skill-mcp?style=for-the-badge&amp;label=pg-migration-skill-mcp&amp;color=111C33&amp;labelColor=0D1526&amp;logo=npm&amp;logoColor=FBBF24"></a>
+  <a href="https://pypi.org/project/defenderskills/"><img alt="defenderskills on PyPI" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/pypi-defenderskills.svg"></a>&emsp;
+  <a href="https://pypi.org/project/agent-airlock-cli/"><img alt="agent-airlock-cli on PyPI" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/pypi-agent-airlock-cli.svg"></a>&emsp;
+  <a href="https://pypi.org/project/agent-ctxtop/"><img alt="agent-ctxtop on PyPI" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/pypi-agent-ctxtop.svg"></a>&emsp;
+  <a href="https://pypi.org/project/cistep/"><img alt="cistep on PyPI" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/pypi-cistep.svg"></a>&emsp;
+  <a href="https://pypi.org/project/diffscope-cli/"><img alt="diffscope-cli on PyPI" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/pypi-diffscope-cli.svg"></a>&emsp;
+  <a href="https://www.npmjs.com/package/pg-migration-skill-mcp"><img alt="pg-migration-skill-mcp on npm" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/npm-pg-migration-skill-mcp.svg"></a>
 </p>
 
 ---
