@@ -137,8 +137,8 @@ The full index, with install and usage notes for every tool, lives at [shenouda.
 </p>
 
 <p align="center">
-  <a href="https://github.com/joe-shenouda"><img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=joe-shenouda&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github&amp;hide_border=true&amp;bg_color=0D1526&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=F59E0B&amp;border_color=1E2D4D&amp;custom_title=GitHub%20Stats"></a>
-  <a href="https://github.com/joe-shenouda?tab=repositories"><img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joe-shenouda&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0D1526&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;border_color=1E2D4D&amp;custom_title=Top%20Languages"></a>
+  <a href="https://github.com/joe-shenouda"><img alt="GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=joe-shenouda&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github&amp;hide_border=true&amp;bg_color=0D1526&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=F59E0B&amp;border_color=1E2D4D&amp;custom_title=GitHub%20Stats"></a>
+  <a href="https://github.com/joe-shenouda?tab=repositories"><img alt="Most used languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=joe-shenouda&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0D1526&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;border_color=1E2D4D&amp;custom_title=Top%20Languages"></a>
 </p>
 
 <p align="center">
