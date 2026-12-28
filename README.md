@@ -9,7 +9,6 @@
   <a href="https://x.com/JoeyShenouda"><img height="30" alt="X" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/x.svg"></a>&emsp;
   <a href="https://shenouda.nl"><img height="30" alt="shenouda.nl" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/shenouda-nl.svg"></a>&emsp;
   <a href="https://joe-shenouda.github.io/"><img height="30" alt="Portfolio" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/portfolio.svg"></a>&emsp;
-  <a href="https://joe-shenouda.github.io/cv.pdf"><img height="30" alt="CV (PDF)" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/cv-pdf.svg"></a>&emsp;
   <a href="https://github.com/joe-shenouda?tab=repositories"><img height="30" alt="Repositories" src="https://raw.githubusercontent.com/joe-shenouda/joe-shenouda/main/assets/badges/repositories.svg"></a>
 </p>
 
@@ -63,7 +62,7 @@ A results-oriented and strategic CISO with extensive experience in leading compl
 | **Interactive Desktop Environment** | Cyber-Consult desktop in the browser: a windowed, interactive desktop environment built with HTML, CSS and JavaScript. | [Live](https://joe-shenouda.github.io/Interactive-Desktop-Environment/) · [Code](https://github.com/joe-shenouda/Interactive-Desktop-Environment) |
 | **TerraNova** | Geospatial intelligence MVP: Next.js + Cesium globe with search, layers, weather and timeline, a Fastify API and PostGIS/Redis/MinIO compose stack (static demo deployed). | [Static demo](https://joe-shenouda.github.io/TerraNova/) · [Code](https://github.com/joe-shenouda/TerraNova) |
 | **Venice.AI API Image Generator** | React/Vite bring-your-own-key image generator for the Venice API with demo mode, aspect presets, friendly error handling and optional remembered key. | [Live](https://joe-shenouda.github.io/Venice-API-Image-Generator2/) · [Code](https://github.com/joe-shenouda/Venice-API-Image-Generator2) |
-| **joe-shenouda.github.io** | Personal portfolio, bilingual CV and project case studies, with a daily portfolio health dashboard. | [Live](https://joe-shenouda.github.io/) · [Code](https://github.com/joe-shenouda/joe-shenouda.github.io) |
+| **joe-shenouda.github.io** | Personal portfolio and project case studies, with a daily portfolio health dashboard. | [Live](https://joe-shenouda.github.io/) · [Code](https://github.com/joe-shenouda/joe-shenouda.github.io) |
 
 ### More repositories
 
@@ -153,4 +152,4 @@ The full index, with install and usage notes for every tool, lives at [shenouda.
 - **Deeper case studies:** pair new projects with hands-on write-ups and reference material on shenouda.nl.
 - **Live portfolio dashboard:** surface CI, release and PyPI status for every repository in one place.
 
-📍 **Portfolio:** [joe-shenouda.github.io](https://joe-shenouda.github.io/) · 📄 **CV:** [cv.html](https://joe-shenouda.github.io/cv.html) · [PDF](https://joe-shenouda.github.io/cv.pdf) · 🌐 **Website:** [shenouda.nl](https://shenouda.nl)
+📍 **Portfolio:** [joe-shenouda.github.io](https://joe-shenouda.github.io/) · 🌐 **Website:** [shenouda.nl](https://shenouda.nl)
